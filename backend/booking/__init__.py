@@ -1,0 +1,1 @@
+"""Booking package for Hair & Spa appointment system"""
